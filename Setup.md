@@ -5,7 +5,7 @@ In order to run the project you must:
 
 1. Install both Docker and Docker Compose.
 
-#### Files to be added to the project
+#### Configuration files to be added to the project
 2. Own a TLS certificate. This must be composed of two files: a certificate file to be named 'dev_cert.pem' and the related key file to be named 'dev_key.pem'. These file are not included in the repository and you must get them in order to use them with the NGINX microservice.
 Place these two files into this path: clikc-recsys-app/nginx-service/cert/. If 'cert' directory does not exist, just create it.
 
