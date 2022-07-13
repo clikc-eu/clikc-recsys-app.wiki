@@ -3,4 +3,6 @@
 
 # CLIKC Recommender System Application
 
-This is the CLIKC Recommender System Application repository for development. It has been developed by using LightFM for the recommender part and FastAPI for the microservice part.
+This is the CLIKC Recommender System Application repository used for development. It has been developed by using LightFM for the recommender part and FastAPI for the microservice part.
+
+The recommender system is just a part of the project outputs that will be developed for Intellectual Output 2 and will provide recommendations on Learning Units for the users of the platform.
