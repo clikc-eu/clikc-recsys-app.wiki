@@ -9,14 +9,23 @@ In order to run the project you must:
 2. Own a TLS certificate. This must be composed of two files: a certificate file to be named 'dev_cert.pem' and the related key file to be named 'dev_key.pem'. These file are not included in the repository and you must get them in order to use them with the NGINX microservice.
 
 3. Produce two configuration files in json format. Both files must be named 'configuration.json'.
- The first 'configuration.json' file will be used by the Model microservice and must have this structure:
+ The first 'configuration.json' file will be used by the **Model microservice** and must have this structure:
 
  `{
-    "access-token": "<insert-your-token>",
+    "access-token": "<insert-your-model-token>",
     "random_mode": false
 }`
 
- For **"access-token"** you should replace <insert-your-token> with your own authentication token string.
+ For **"access-token"** you should replace <insert-your-model-token> with your own authentication token string.
  **"random_mode"** is a boolean field that can be used in order to enable random recommendations mode (if true).
 
+ The second 'configuration.json' file will be used by the **Backend Interface microservice** and must have this structure:
 
+ `{
+    "access-token": "<insert-your-backend-interface-token>",
+    "model-token": "<insert-your-model-token>"
+}`
+
+ For **"model-token"** you should replace <insert-your-model-token> with the same authentication token string used for the previous 'configuration.json' file (the one used for the Model microservice).
+ For **"access-token"** you should replace <insert-your-backend-interface-token> with your own authentication token string, possibly different from the previous one.
+ 
