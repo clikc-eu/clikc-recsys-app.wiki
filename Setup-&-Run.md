@@ -1,11 +1,20 @@
-### Pre-requisites
+### How to configure and execute the project
 
-#### Necessary software
+#### Basic steps
 In order to run the project you must:
 
 0. Clone this repository.
 
 1. Install both Docker and Docker Compose.
+
+2. Add configuration files and local dataset to the cloned project (see below sections).
+
+3. Open the Terminale (or prompt) application and go to ~/clikc-recsys-app/
+
+4. Start Docker, type _**"docker-compose up -d"**_ in the terminal and press enter.
+
+5. Open your browser and go to https://localhost:8080/api/v1/recsys-interface/docs to access the documentation
+and try out the functionalities of the recommender system.
 
 #### Configuration files to be added to the project
 2. Own a TLS certificate. This must be composed of two files: a certificate file to be named 'dev_cert.pem' and the related key file to be named 'dev_key.pem'. These file are not included in the repository and you must get them in order to use them with the NGINX microservice.
@@ -36,7 +45,7 @@ Place these two files into this path: clikc-recsys-app/nginx-service/cert/. If '
 
  Place this file into this path: clikc-recsys-app/recsys-interface-service/
 
-#### Local Database to be used
+#### Local Dataset to be used
 The project currently runs by using a local dataset stored in a pickle file. Anyway a human-readable version of data is always available in json format.
 
 The local dataset (pickle file) is built starting from two json files (for users and items) which are mandatory in order to make the project runnable:
