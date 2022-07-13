@@ -33,3 +33,18 @@ Place these two files into this path: clikc-recsys-app/nginx-service/cert/. If '
  For **"access-token"** you should replace <insert-your-backend-interface-token> with your own authentication token string, possibly different from the previous one.
 
  Place this file into this path: clikc-recsys-app/recsys-interface-service/
+
+#### Local Database to be used
+The project currently runs by using a local dataset stored in a pickle file. Anyway a human-readable version of data is always available in json format.
+
+The local dataset (pickle file) is built starting from two json files (for users and items) which are mandatory in order to make the project runnable:
+
+4. In clikc-recsys-app/model-service/ create a folder and name it 'local_dataset'.
+Here is where you will find the built local dataset.
+
+5. Go to clikc-recsys-app/model-service/local_dataset/. Create a folder and name it 'base_data'.
+
+6. Generate 'users.json' (use this naming) json file and place it in clikc-recsys-app/model-service/local_dataset/base_data/.
+This json file contains user data and must have the following structure:
+
+`[{"id":<int>,"first_name":<string>,"last_name":<string>,"username":<string>,"email":<string>,"gender":<string}, {...}, ...]`
