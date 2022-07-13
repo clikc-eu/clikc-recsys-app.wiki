@@ -47,4 +47,6 @@ Here is where you will find the built local dataset.
 6. Generate 'users.json' (use this naming) json file and place it in clikc-recsys-app/model-service/local_dataset/base_data/.
 This json file contains user data and must have the following structure:
 
-`[{"id":<int>,"first_name":<string>,"last_name":<string>,"username":<string>,"email":<string>,"gender":<string}, {...}, ...]`
+`[
+{
+"id":<int>,"first_name":<string>,"last_name":<string>,"username":<string>,"email":<string>,"gender":<string}, {...}, ...]`
