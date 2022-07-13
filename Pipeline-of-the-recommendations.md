@@ -1,4 +1,4 @@
 Here we provide the recommendations pipeline schema.
 
 #### Recommendation Pipeline:
-![](docs/images/pipeline.png?raw=true)
+![](https://github.com/clikc-eu/clikc-recsys-app/blob/main/docs/images/pipeline.png)
