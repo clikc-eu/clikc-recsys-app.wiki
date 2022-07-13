@@ -17,10 +17,10 @@ In order to run the project you must:
 and try out the functionalities of the recommender system.
 
 #### Configuration files to be added to the project
-2. Own a TLS certificate. This must be composed of two files: a certificate file to be named 'dev_cert.pem' and the related key file to be named 'dev_key.pem'. These file are not included in the repository and you must get them in order to use them with the NGINX microservice.
+- Get a TLS certificate. This must be composed of two files: a certificate file to be named 'dev_cert.pem' and the related key file to be named 'dev_key.pem'. These file are not included in the repository and you must get them in order to use them with the NGINX microservice.
 Place these two files into this path: clikc-recsys-app/nginx-service/cert/. If 'cert' directory does not exist, just create it.
 
-3. Produce two configuration files in json format. Both files must be named 'configuration.json'.
+- Produce two configuration files in json format. Both files must be named 'configuration.json'.
  The first 'configuration.json' file will be used by the **Model microservice** and must have this structure:
 
  `{
@@ -50,19 +50,19 @@ The project currently runs by using a local dataset stored in a pickle file. Any
 
 The local dataset (pickle file) is built starting from two json files (for users and items) which are mandatory in order to make the project runnable:
 
-4. In clikc-recsys-app/model-service/ create a folder and name it 'local_dataset'.
+1. In clikc-recsys-app/model-service/ create a folder and name it 'local_dataset'.
 Here is where you will find the built local dataset.
 
-5. Go to clikc-recsys-app/model-service/local_dataset/. Create a folder and name it 'base_data'.
+2. Go to clikc-recsys-app/model-service/local_dataset/. Create a folder and name it 'base_data'.
 
-6. Generate a 'users.json' (use this naming) json file and place it in clikc-recsys-app/model-service/local_dataset/base_data/.
+3. Generate a 'users.json' (use this naming) json file and place it in clikc-recsys-app/model-service/local_dataset/base_data/.
 This json file contains user data and must have the following structure:
 
 `[{"id":1,"first_name":"Mario","last_name":"Rossi","username":"m_rossi_1","email":"mario_rossi@email.com","gender":"Male"}, {...}, ...]`
 
 where "id" is an integer number (i.e. 1, 2, etc..) and other files are strings (these strings are not useful for the recommender).
 
-7. Generate an 'items.json' (use this naming) json file and place it in clikc-recsys-app/model-service/local_dataset/base_data/.
+4. Generate an 'items.json' (use this naming) json file and place it in clikc-recsys-app/model-service/local_dataset/base_data/.
 This json file contains item (Learning Unit) data and must have the following structure:
 
 `[
