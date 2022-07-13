@@ -10,10 +10,12 @@ In order to run the project you must:
 
 3. Produce two configuration files in json format. Both files must be named 'configuration.json'.
 The first 'configuration.json' file will be used by the Model microservice and must have this structure:
+
 `{
     "access-token": "<insert-your-token>",
     "random_mode": false
 }`
+
 For **"access-token"** you should replace <insert-your-token> with your own authentication token string.
 **"random_mode"** is a boolean field that can be used in order to enable random recommendations mode (if true).
 
