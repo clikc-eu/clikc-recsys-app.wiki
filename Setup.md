@@ -44,9 +44,30 @@ Here is where you will find the built local dataset.
 
 5. Go to clikc-recsys-app/model-service/local_dataset/. Create a folder and name it 'base_data'.
 
-6. Generate 'users.json' (use this naming) json file and place it in clikc-recsys-app/model-service/local_dataset/base_data/.
+6. Generate a 'users.json' (use this naming) json file and place it in clikc-recsys-app/model-service/local_dataset/base_data/.
 This json file contains user data and must have the following structure:
 
 `[{"id":1,"first_name":"Mario","last_name":"Rossi","username":"m_rossi_1","email":"mario_rossi@email.com","gender":"Male"}, {...}, ...]`
 
-where "id" is a number (i.e. 1, 2, etc..) and other files are strings (these strings are not useful for the recommender).
+where "id" is an integer number (i.e. 1, 2, etc..) and other files are strings (these strings are not useful for the recommender).
+
+7. Generate an 'items.json' (use this naming) json file and place it in clikc-recsys-app/model-service/local_dataset/base_data/.
+This json file contains item (Learning Unit) data and must have the following structure:
+
+`[
+    {
+        "item_id": 1,
+        "title": "This is a title",
+        "theme": "This is usually a generic keyword",
+        "subtitle": "This is a subtitle",
+        "language_name": "en",
+        "keywords": [
+            "keyword_1",
+            "keyword_2
+        ],
+        "introduction": "Insert here a long text.",
+        "fulltext": "Insert here a very long text."
+    }, 
+    {...}, ...]`
+
+where "item_id" is an integer number (i.e. 1, 2, etc..).
