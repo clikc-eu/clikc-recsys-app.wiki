@@ -3,6 +3,8 @@
 #### Necessary software
 In order to run the project you must:
 
+0. Clone this repository.
+
 1. Install both Docker and Docker Compose.
 
 #### Configuration files to be added to the project
