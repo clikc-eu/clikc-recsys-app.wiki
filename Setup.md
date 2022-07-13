@@ -7,6 +7,7 @@ In order to run the project you must:
 
 #### Files to be added to the project
 2. Own a TLS certificate. This must be composed of two files: a certificate file to be named 'dev_cert.pem' and the related key file to be named 'dev_key.pem'. These file are not included in the repository and you must get them in order to use them with the NGINX microservice.
+Place these two files into this path: clikc-recsys-app/nginx-service/cert/. If 'cert' directory does not exist, just create it.
 
 3. Produce two configuration files in json format. Both files must be named 'configuration.json'.
  The first 'configuration.json' file will be used by the **Model microservice** and must have this structure:
@@ -19,6 +20,8 @@ In order to run the project you must:
  For **"access-token"** you should replace <insert-your-model-token> with your own authentication token string.
  **"random_mode"** is a boolean field that can be used in order to enable random recommendations mode (if true).
 
+ Place this file into this path: clikc-recsys-app/model-service/
+
  The second 'configuration.json' file will be used by the **Backend Interface microservice** and must have this structure:
 
  `{
@@ -28,4 +31,5 @@ In order to run the project you must:
 
  For **"model-token"** you should replace <insert-your-model-token> with the same authentication token string used for the previous 'configuration.json' file (the one used for the Model microservice).
  For **"access-token"** you should replace <insert-your-backend-interface-token> with your own authentication token string, possibly different from the previous one.
- 
+
+ Place this file into this path: clikc-recsys-app/recsys-interface-service/
