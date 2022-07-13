@@ -9,7 +9,7 @@ In order to run the project you must:
 
 2. Add configuration files and local dataset to the cloned project (see below sections).
 
-3. Open the Terminale (or prompt) application and go to ~/clikc-recsys-app/
+3. Open the Terminal (or prompt) application and go to ~/clikc-recsys-app/
 
 4. Start Docker, type _**"docker-compose up -d"**_ in the terminal and press enter.
 
