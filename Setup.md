@@ -49,4 +49,4 @@ This json file contains user data and must have the following structure:
 
 `[{"id":<int>,"first_name":<string>,"last_name":<string>,"username":<string>,"email":<string>,"gender":<string}, {...}, ...]`
 
-where "id" is a number (i.e. 1, 2, etc..) and other files are strings (content is not useful for the recommender).
+where "id" is a number (i.e. 1, 2, etc..) and other files are strings (these strings are not useful for the recommender).
