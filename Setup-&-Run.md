@@ -84,3 +84,7 @@ This json file contains item (Learning Unit) data and must have the following st
 where "item_id" is an integer number (i.e. 1, 2, etc..). "keywords" is a list of strings of keywords. Other fields are strings containing text.
 
 **_WARNING:_** The recommender system accepts **only** an 'item.json' file having at least 12 different types of "theme" inside the whole file (if more than 12 are available a random selection will be done). Plus it is mandatory to have at least 30 records for each of the 12 selected themes (if more than 30 are available a selection will be done).
+
+### Random mode (JUST IN CASE)
+If necessary, the recommendation system can be started in "random" mode. This mode allows you to provide recommendations randomly.
+To do this you need to open the "configuration.json" file, in click-recsys-app/model-service, and set the "random_mode" field to "true". Then start (or re-start) the recommendation system as previously described.
