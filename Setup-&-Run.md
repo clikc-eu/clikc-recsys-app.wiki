@@ -50,10 +50,12 @@ Place these two files into this path: clikc-recsys-app/nginx-service/cert/. If '
 
  Place this file into this path: clikc-recsys-app/recsys-interface-service/
 
-#### Local Dataset to be used
-The project currently runs by using a local dataset stored in a pickle file. Anyway a human-readable version of data is always available in json format.
+#### Dataset to be used
 
-The local dataset (pickle file) is built starting from two json files (for users and items) which are mandatory in order to make the project runnable:
+##### Local Dataset (Users and Labour Market Learning Units)
+The project currently runs by using a local dataset stored in a pickle file for users and Labour Market Learning Units. Anyway a human-readable version of data is always available in json format (in development phase).
+
+The local dataset (pickle file) is built starting from one json file (for users) which is mandatory in order to make the project runnable:
 
 1. In clikc-recsys-app/model-service/ create a folder and name it 'local_dataset'.
 Here is where you will find the built local dataset.
@@ -67,29 +69,10 @@ This json file contains user data and must have the following structure:
 
 where "id" is an integer number (i.e. 1, 2, etc..) and other files are strings (these strings are not useful for the recommender).
 
-4. Generate an 'items.json' (use this naming) json file and place it in clikc-recsys-app/model-service/local_dataset/base_data/.
-This json file contains item (Learning Unit) data and must have the following structure:
-
-`[
-    {
-        "item_id": 1,
-        "title": "This is a title",
-        "theme": "This is usually a generic keyword",
-        "subtitle": "This is a subtitle",
-        "language_name": "en",
-        "keywords": [
-            "keyword_1",
-            "keyword_2
-        ],
-        "introduction": "Insert here a long text.",
-        "fulltext": "Insert here a very long text."
-    }, 
-    {...}, ...]`
-
-where "item_id" is an integer number (i.e. 1, 2, etc..). "keywords" is a list of strings of keywords. Other fields are strings containing text.
-
-**_WARNING:_** The recommender system accepts **only** an 'item.json' file having at least 12 different types of "theme" inside the whole file (if more than 12 are available a random selection will be done). Plus it is mandatory to have at least 30 records for each of the 12 selected themes (if more than 30 are available a selection will be done).
+##### Online Dataset (items)
+4. Items (Learning Units) must be provided via an online Database (parameters inserted in the above part of this file)
+Learning Units must be provided according to a DB table having a structure (schema) as described in the clikc-recsys-app/model-service/app/api/repository/learning_unit.py.
 
 ### Random mode (JUST IN CASE)
-If necessary, the recommendation system can be started in "random" mode. This mode allows you to provide recommendations randomly.
+If necessary, the recommendation system can be started in "random" mode. This mode allows you to provide recommendations randomly. Here no trained model is used.
 To do this you need to open the "configuration.json" file, in click-recsys-app/model-service, and set the "random_mode" field to "true". Then start (or re-start) the recommendation system as previously described.
