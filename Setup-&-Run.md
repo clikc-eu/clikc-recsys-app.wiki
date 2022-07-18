@@ -25,7 +25,12 @@ Place these two files into this path: clikc-recsys-app/nginx-service/cert/. If '
 
  `{
     "access-token": "<insert-your-model-token>",
-    "random_mode": false
+    "random_mode": false,
+    "db": "<insert-your-db-name>",
+    "user": "<insert-your-db-user>",
+    "pw": "<insert-your-db-password>",
+    "ip": "<insert-your-db-ip>",
+    "port": "<insert-your-db-port>"
 }`
 
  For **"access-token"** you should replace <insert-your-model-token> with your own authentication token string.
